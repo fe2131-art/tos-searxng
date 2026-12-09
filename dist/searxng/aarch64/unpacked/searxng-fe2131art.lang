@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the SearXNG TOS 7 Docker application.
+# File name MUST be: searxng.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG 是 TerraMaster NAS 上的开源元搜索引擎，可汇总多个外部搜索引擎的结果且不追踪用户。基于官方 SearXNG 容器镜像打包（AGPL-3.0），单个容器；首次启动时会在 TOS 数据文件夹中自动生成包含随机密钥的设置文件，请保密并随 NAS 的其他数据一起备份。没有身份验证且连接为明文 HTTP，任何能访问该端口的人都可以使用搜索。请仅在可信局域网中使用，切勿暴露到互联网。搜索请求会发送到外部搜索引擎，因此需要互联网连接；首次下载约 104 MB。"
+
+[zh-hk]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG 是 TerraMaster NAS 上的開源元搜尋引擎，可彙總多個外部搜尋引擎的結果且不追蹤使用者。基於官方 SearXNG 容器映像打包（AGPL-3.0），單個容器；首次啟動時會在 TOS 資料資料夾中自動產生包含隨機密鑰的設定檔，請保密並隨 NAS 的其他資料一起備份。沒有身分驗證且連線為明文 HTTP，任何能存取該連接埠的人都可以使用搜尋。請僅在可信區域網路中使用，切勿暴露到網際網路。搜尋請求會傳送到外部搜尋引擎，因此需要網際網路連線；首次下載約 104 MB。"
+
+[en-us]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG is an open-source metasearch engine on your TerraMaster NAS that combines results from many external search engines without tracking you. Packaged from the official SearXNG container image (AGPL-3.0), a single container; on first start it automatically generates its settings file with a random secret key in the TOS data folder, so keep that folder private and back it up with the rest of your NAS data. There is no authentication and the connection is plain HTTP, so anyone who can reach the port can use the search. Trusted LAN only, never expose it to the internet. Searches are sent to external search engines, so an internet connection is required; the first download is about 104 MB."
+
+[ko-kr]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG는 TerraMaster NAS에서 여러 외부 검색 엔진의 결과를 추적 없이 모아 주는 오픈소스 메타 검색 엔진입니다. 공식 SearXNG 컨테이너 이미지(AGPL-3.0)로 패키징된 단일 컨테이너이며, 처음 시작할 때 TOS 데이터 폴더에 무작위 비밀 키가 포함된 설정 파일을 자동으로 생성하므로 해당 폴더를 비공개로 유지하고 NAS의 다른 데이터와 함께 백업하십시오. 인증이 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 검색을 사용할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 검색은 외부 검색 엔진으로 전송되므로 인터넷 연결이 필요하며, 첫 다운로드는 약 104 MB입니다."
+
+[ja-jp]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG は TerraMaster NAS 上で動作するオープンソースのメタ検索エンジンで、複数の外部検索エンジンの結果を追跡なしにまとめて表示します。公式 SearXNG コンテナイメージ（AGPL-3.0）でパッケージングした単一コンテナで、初回起動時にランダムな秘密鍵を含む設定ファイルが TOS データフォルダに自動生成されるため、そのフォルダは非公開に保ち、NAS の他のデータと一緒にバックアップしてください。認証はなく接続は平文 HTTP のため、ポートに到達できる人は誰でも検索を利用できます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。検索は外部検索エンジンへ送信されるためインターネット接続が必要で、初回ダウンロードは約 104 MB です。"
+
+[de-de]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG ist eine Open-Source-Metasuchmaschine auf Ihrem TerraMaster NAS, die Ergebnisse vieler externer Suchmaschinen ohne Tracking zusammenführt. Gepackt aus dem offiziellen SearXNG-Container-Image (AGPL-3.0), ein einzelner Container; beim ersten Start erzeugt es seine Einstellungsdatei mit einem zufälligen geheimen Schlüssel automatisch im TOS-Datenordner, halten Sie diesen Ordner daher privat und sichern Sie ihn mit den übrigen NAS-Daten. Es gibt keine Authentifizierung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder mit Zugriff auf den Port die Suche nutzen kann. Nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben. Suchanfragen gehen an externe Suchmaschinen, eine Internetverbindung ist erforderlich; der erste Download beträgt etwa 104 MB."
+
+[fr-fr]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG est un métamoteur de recherche open source sur votre NAS TerraMaster qui combine les résultats de nombreux moteurs externes sans vous suivre. Package créé à partir de l'image de conteneur officielle SearXNG (AGPL-3.0), un seul conteneur ; au premier démarrage, il génère automatiquement son fichier de réglages avec une clé secrète aléatoire dans le dossier de données TOS, gardez donc ce dossier privé et sauvegardez-le avec le reste de vos données NAS. Il n'y a aucune authentification et la connexion est en HTTP non chiffré, donc toute personne pouvant atteindre le port peut utiliser la recherche. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Les recherches sont envoyées à des moteurs externes, une connexion Internet est donc requise ; le premier téléchargement fait environ 104 Mo."
+
+[it-it]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG è un metamotore di ricerca open source sul tuo NAS TerraMaster che combina i risultati di molti motori esterni senza tracciarti. Pacchetto basato sull'immagine container ufficiale SearXNG (AGPL-3.0), un singolo container; al primo avvio genera automaticamente il file di impostazioni con una chiave segreta casuale nella cartella dati TOS, quindi mantieni privata quella cartella ed eseguine il backup con il resto dei dati del NAS. Non c'è autenticazione e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può usare la ricerca. Solo su LAN fidata, non esporlo mai a Internet. Le ricerche vengono inviate a motori esterni, quindi è necessaria una connessione Internet; il primo download è di circa 104 MB."
+
+[es-es]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG es un metabuscador de código abierto en tu NAS TerraMaster que combina resultados de muchos buscadores externos sin rastrearte. Empaquetado desde la imagen de contenedor oficial de SearXNG (AGPL-3.0), un solo contenedor; en el primer arranque genera automáticamente su archivo de ajustes con una clave secreta aleatoria en la carpeta de datos de TOS, así que mantén esa carpeta privada y haz copia de seguridad junto con el resto de tus datos del NAS. No hay autenticación y la conexión es HTTP sin cifrar, así que cualquiera que pueda llegar al puerto puede usar la búsqueda. Solo en una LAN de confianza, nunca lo expongas a Internet. Las búsquedas se envían a buscadores externos, por lo que se requiere conexión a Internet; la primera descarga es de unos 104 MB."
+
+[hu-hu]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "A SearXNG nyílt forráskódú metakereső a TerraMaster NAS-on, amely számos külső keresőmotor eredményeit egyesíti követés nélkül. A hivatalos SearXNG konténerkép (AGPL-3.0) alapján csomagolva, egyetlen konténer; első indításkor automatikusan létrehozza a beállításfájlt véletlen titkos kulccsal a TOS adatmappájában, ezért tartsa ezt a mappát privátan, és készítsen róla biztonsági másolatot a NAS többi adatával együtt. Nincs hitelesítés és a kapcsolat titkosítatlan HTTP, így aki eléri a portot, használhatja a keresést. Csak megbízható LAN-on, soha ne tegye ki az internetnek. A keresések külső keresőmotorokhoz mennek, ezért internetkapcsolat szükséges; az első letöltés körülbelül 104 MB."
+
+[pl-pl]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG to otwarta metawyszukiwarka na Twoim NAS TerraMaster, łącząca wyniki wielu zewnętrznych wyszukiwarek bez śledzenia. Pakiet oparty na oficjalnym obrazie kontenera SearXNG (AGPL-3.0), jeden kontener; przy pierwszym uruchomieniu automatycznie tworzy plik ustawień z losowym kluczem tajnym w folderze danych TOS, więc zachowaj ten folder jako prywatny i twórz jego kopie zapasowe wraz z resztą danych NAS. Brak uwierzytelniania, a połączenie to zwykły HTTP, więc każdy, kto może dotrzeć do portu, może korzystać z wyszukiwania. Tylko w zaufanej sieci LAN, nigdy nie wystawiaj na Internet. Zapytania są wysyłane do zewnętrznych wyszukiwarek, więc wymagane jest połączenie internetowe; pierwsze pobranie to około 104 MB."
+
+[tr-tr]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG, TerraMaster NAS'ınızda birçok harici arama motorunun sonuçlarını sizi izlemeden birleştiren açık kaynaklı bir meta arama motorudur. Resmi SearXNG konteyner imajından (AGPL-3.0) paketlenmiş tek konteynerdir; ilk başlatmada rastgele gizli anahtar içeren ayar dosyasını TOS veri klasöründe otomatik oluşturur, bu klasörü gizli tutun ve NAS verilerinizin geri kalanıyla birlikte yedekleyin. Kimlik doğrulama yoktur ve bağlantı düz HTTP'dir, bu yüzden porta ulaşabilen herkes aramayı kullanabilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. Aramalar harici arama motorlarına gönderilir, bu nedenle internet bağlantısı gerekir; ilk indirme yaklaşık 104 MB'dir."
+
+[ru-ru]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG — метапоисковая система с открытым исходным кодом на вашем TerraMaster NAS, объединяющая результаты многих внешних поисковых систем без отслеживания. Пакет на основе официального контейнерного образа SearXNG (AGPL-3.0), один контейнер; при первом запуске автоматически создаёт файл настроек со случайным секретным ключом в папке данных TOS, поэтому храните эту папку в тайне и делайте её резервные копии вместе с остальными данными NAS. Аутентификации нет, соединение — обычный HTTP, поэтому любой, кто может достичь порта, может пользоваться поиском. Только в доверенной локальной сети, никогда не публикуйте в интернете. Запросы отправляются во внешние поисковые системы, поэтому требуется подключение к интернету; первая загрузка — около 104 МБ."
+
+[pt-pt]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "O SearXNG é um metamotor de pesquisa de código aberto no seu NAS TerraMaster que combina resultados de muitos motores externos sem o rastrear. Empacotado a partir da imagem de contentor oficial do SearXNG (AGPL-3.0), um único contentor; no primeiro arranque gera automaticamente o ficheiro de definições com uma chave secreta aleatória na pasta de dados TOS, por isso mantenha essa pasta privada e faça cópia de segurança com o resto dos dados do NAS. Não há autenticação e a ligação é HTTP simples, pelo que qualquer pessoa que alcance a porta pode usar a pesquisa. Apenas numa LAN de confiança, nunca o exponha à Internet. As pesquisas são enviadas para motores externos, pelo que é necessária ligação à Internet; a primeira transferência é de cerca de 104 MB."
+
+[cs-cz]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG je open source metavyhledávač na vašem NAS TerraMaster, který kombinuje výsledky mnoha externích vyhledávačů bez sledování. Balíček z oficiálního kontejnerového obrazu SearXNG (AGPL-3.0), jeden kontejner; při prvním spuštění automaticky vytvoří soubor nastavení s náhodným tajným klíčem ve složce dat TOS, proto tuto složku uchovávejte v soukromí a zálohujte ji se zbytkem dat NAS. Chybí ověření a připojení je prosté HTTP, takže vyhledávání může používat každý, kdo dosáhne na port. Pouze v důvěryhodné LAN, nikdy nevystavujte internetu. Dotazy se odesílají externím vyhledávačům, takže je nutné připojení k internetu; první stažení má asi 104 MB."
+
+[da-dk]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG er en open source-metasearchmaskine på din TerraMaster NAS, der kombinerer resultater fra mange eksterne søgemaskiner uden at spore dig. Pakket fra det officielle SearXNG-containerimage (AGPL-3.0), én container; ved første start genererer den automatisk sin indstillingsfil med en tilfældig hemmelig nøgle i TOS-data-mappen, så hold mappen privat og sikkerhedskopiér den med resten af dine NAS-data. Der er ingen godkendelse, og forbindelsen er almindelig HTTP, så alle, der kan nå porten, kan bruge søgningen. Kun på et betroet LAN, udstil den aldrig på internettet. Søgninger sendes til eksterne søgemaskiner, så en internetforbindelse er nødvendig; første download er ca. 104 MB."
+
+[nl-nl]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG is een open-source metazoekmachine op uw TerraMaster NAS die resultaten van veel externe zoekmachines combineert zonder u te volgen. Verpakt vanuit de officiële SearXNG-containerimage (AGPL-3.0), één container; bij de eerste start genereert deze automatisch het instellingenbestand met een willekeurige geheime sleutel in de TOS-datamap, houd die map dus privé en maak er een back-up van met de rest van uw NAS-gegevens. Er is geen authenticatie en de verbinding is gewoon HTTP, dus iedereen die de poort kan bereiken kan de zoekfunctie gebruiken. Alleen op een vertrouwd LAN, stel deze nooit bloot aan internet. Zoekopdrachten worden naar externe zoekmachines gestuurd, dus een internetverbinding is vereist; de eerste download is ongeveer 104 MB."
+
+[nb-no]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG er en metasearch-motor med åpen kildekode på din TerraMaster NAS som kombinerer resultater fra mange eksterne søkemotorer uten å spore deg. Pakket fra det offisielle SearXNG-containerbildet (AGPL-3.0), én container; ved første oppstart genererer den automatisk innstillingsfilen med en tilfeldig hemmelig nøkkel i TOS-datamappen, så hold mappen privat og sikkerhetskopier den med resten av NAS-dataene dine. Det er ingen autentisering og tilkoblingen er vanlig HTTP, så alle som kan nå porten kan bruke søket. Kun på et pålitelig LAN, eksponer den aldri mot internett. Søk sendes til eksterne søkemotorer, så en internettilkobling er nødvendig; første nedlasting er ca. 104 MB."
+
+[sv-se]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG är en metasearch-motor med öppen källkod på din TerraMaster NAS som kombinerar resultat från många externa sökmotorer utan att spåra dig. Paketerad från den officiella SearXNG-containerbilden (AGPL-3.0), en enda container; vid första start genererar den automatiskt inställningsfilen med en slumpmässig hemlig nyckel i TOS-datamappen, så håll mappen privat och säkerhetskopiera den med resten av dina NAS-data. Det finns ingen autentisering och anslutningen är vanlig HTTP, så alla som kan nå porten kan använda sökningen. Endast på ett betrott LAN, exponera den aldrig mot internet. Sökningar skickas till externa sökmotorer, så en internetanslutning krävs; första nedladdningen är cirka 104 MB."
+
+[el-gr]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "Το SearXNG είναι μια μηχανή μετα-αναζήτησης ανοιχτού κώδικα στο TerraMaster NAS σας που συνδυάζει αποτελέσματα από πολλές εξωτερικές μηχανές αναζήτησης χωρίς να σας παρακολουθεί. Συσκευασμένο από την επίσημη εικόνα container SearXNG (AGPL-3.0), ένα container· στην πρώτη εκκίνηση δημιουργεί αυτόματα το αρχείο ρυθμίσεων με τυχαίο μυστικό κλειδί στον φάκελο δεδομένων TOS, οπότε κρατήστε αυτόν τον φάκελο ιδιωτικό και δημιουργήστε αντίγραφα ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS. Δεν υπάρχει έλεγχος ταυτότητας και η σύνδεση είναι απλό HTTP, οπότε όποιος φτάσει στη θύρα μπορεί να χρησιμοποιήσει την αναζήτηση. Μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Οι αναζητήσεις αποστέλλονται σε εξωτερικές μηχανές, οπότε απαιτείται σύνδεση στο διαδίκτυο· η πρώτη λήψη είναι περίπου 104 MB."
+
+[ro-ro]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG este un metamotor de căutare open source pe NAS-ul dvs. TerraMaster care combină rezultatele multor motoare externe fără a vă urmări. Pachet din imaginea oficială de container SearXNG (AGPL-3.0), un singur container; la prima pornire generează automat fișierul de setări cu o cheie secretă aleatorie în folderul de date TOS, așa că păstrați acel folder privat și faceți-i copie de rezervă cu restul datelor NAS. Nu există autentificare și conexiunea este HTTP simplu, deci oricine poate ajunge la port poate folosi căutarea. Numai într-un LAN de încredere, nu îl expuneți niciodată la internet. Căutările sunt trimise către motoare externe, deci este necesară o conexiune la internet; prima descărcare este de aproximativ 104 MB."
+
+[th-th]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG เป็นเครื่องมือค้นหาแบบเมตาโอเพนซอร์สบน TerraMaster NAS ของคุณ ที่รวมผลลัพธ์จากเครื่องมือค้นหาภายนอกหลายแห่งโดยไม่ติดตามคุณ แพ็กเกจจากอิมเมจคอนเทนเนอร์ SearXNG อย่างเป็นทางการ (AGPL-3.0) คอนเทนเนอร์เดียว เมื่อเริ่มครั้งแรกจะสร้างไฟล์การตั้งค่าพร้อมคีย์ลับแบบสุ่มในโฟลเดอร์ข้อมูล TOS โดยอัตโนมัติ โปรดเก็บโฟลเดอร์นั้นเป็นส่วนตัวและสำรองข้อมูลพร้อมข้อมูล NAS อื่น ๆ ไม่มีการยืนยันตัวตนและการเชื่อมต่อเป็น HTTP ธรรมดา ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถใช้การค้นหาได้ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดสู่อินเทอร์เน็ต การค้นหาจะถูกส่งไปยังเครื่องมือค้นหาภายนอก จึงต้องเชื่อมต่ออินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 104 MB"
+
+[vi-vn]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG là công cụ metasearch mã nguồn mở trên NAS TerraMaster của bạn, kết hợp kết quả từ nhiều công cụ tìm kiếm bên ngoài mà không theo dõi bạn. Đóng gói từ hình ảnh container SearXNG chính thức (AGPL-3.0), một container duy nhất; khi khởi động lần đầu, nó tự động tạo tệp cài đặt với khóa bí mật ngẫu nhiên trong thư mục dữ liệu TOS, vì vậy hãy giữ thư mục đó riêng tư và sao lưu cùng phần còn lại của dữ liệu NAS. Không có xác thực và kết nối là HTTP thường, nên bất kỳ ai truy cập được cổng đều có thể dùng tìm kiếm. Chỉ dùng trong LAN đáng tin cậy, không bao giờ đưa ra internet. Tìm kiếm được gửi tới các công cụ bên ngoài nên cần kết nối internet; lần tải đầu tiên khoảng 104 MB."
+
+[id-id]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG adalah mesin metasearch sumber terbuka di NAS TerraMaster Anda yang menggabungkan hasil dari banyak mesin pencari eksternal tanpa melacak Anda. Dikemas dari image container resmi SearXNG (AGPL-3.0), satu container; saat pertama kali dimulai, ia secara otomatis membuat file pengaturan dengan kunci rahasia acak di folder data TOS, jadi jaga folder itu tetap pribadi dan cadangkan bersama data NAS lainnya. Tidak ada autentikasi dan koneksinya HTTP biasa, sehingga siapa pun yang dapat mencapai port dapat menggunakan pencarian. Hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Pencarian dikirim ke mesin pencari eksternal, sehingga koneksi internet diperlukan; unduhan pertama sekitar 104 MB."
+
+[ar-sa]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG هو محرك بحث تجميعي مفتوح المصدر على جهاز TerraMaster NAS يجمع نتائج العديد من محركات البحث الخارجية دون تتبعك. مُعبأ من صورة الحاوية الرسمية SearXNG (AGPL-3.0)، حاوية واحدة؛ عند أول تشغيل ينشئ تلقائيًا ملف الإعدادات بمفتاح سري عشوائي في مجلد بيانات TOS، لذا حافظ على خصوصية ذلك المجلد وانسخه احتياطيًا مع بقية بيانات NAS. لا توجد مصادقة والاتصال HTTP عادي، لذا يمكن لأي شخص يصل إلى المنفذ استخدام البحث. في شبكة محلية موثوقة فقط، ولا تعرضه للإنترنت أبدًا. تُرسل عمليات البحث إلى محركات خارجية، لذا يلزم اتصال بالإنترنت؛ التنزيل الأول حوالي 104 MB."
+
+[he-il]
+name = "SearXNG"
+auth = "fe2131-art"
+descript = "SearXNG הוא מנוע מטא-חיפוש בקוד פתוח ב-TerraMaster NAS שלך המשלב תוצאות ממנועי חיפוש חיצוניים רבים מבלי לעקוב אחריך. ארוז מתמונת המכולה הרשמית של SearXNG (AGPL-3.0), מכולה אחת; בהפעלה הראשונה הוא יוצר אוטומטית את קובץ ההגדרות עם מפתח סודי אקראי בתיקיית נתוני TOS, לכן שמור על תיקייה זו פרטית וגבה אותה עם שאר נתוני ה-NAS. אין אימות והחיבור הוא HTTP רגיל, כך שכל מי שיכול להגיע לפורט יכול להשתמש בחיפוש. רק ברשת LAN מהימנה, לעולם אל תחשוף אותו לאינטרנט. החיפושים נשלחים למנועי חיפוש חיצוניים, לכן נדרש חיבור לאינטרנט; ההורדה הראשונה היא כ-104 MB."

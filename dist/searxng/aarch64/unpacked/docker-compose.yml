@@ -1,0 +1,65 @@
+version: "3.8"
+
+services:
+  searxng-fe2131art:
+    # Official SearXNG image (searxng/searxng on Docker
+    # Hub, upstream's own image), version-pinned to the
+    # dated upstream build tag, not latest.
+    image: searxng/searxng:2026.12.6-410179429
+    container_name: searxng-fe2131art
+    restart: unless-stopped
+    volumes:
+      # The image's two declared volumes, as separate
+      # subfolders of the one TOS data folder:
+      # config/ -> /etc/searxng holds settings.yml.
+      # On first start with an empty folder the image
+      # entrypoint creates settings.yml from its
+      # template and replaces the template secret_key
+      # with a random value generated from
+      # /dev/urandom, so no secret is packaged and no
+      # manual pre-configuration is needed. Keep this
+      # folder private and back it up with the rest of
+      # the NAS data; editing settings.yml there is how
+      # the instance is customized.
+      # cache/ -> /var/cache/searxng holds the runtime
+      # cache (favicon cache etc.).
+      - /Volume1/DockerAppData/searxng-fe2131art/data/config:/etc/searxng
+      - /Volume1/DockerAppData/searxng-fe2131art/data/cache:/var/cache/searxng
+    # Web interface only (8080 inside the container).
+    ports:
+      - "18151:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override and no command: override — the
+    # image declares no User, its entrypoint sets up
+    # ownership of the two volumes, generates
+    # settings.yml with a random secret_key on first
+    # start, and execs the server. The rate limiter is
+    # off in the upstream default settings
+    # (server.limiter: false), so the optional Valkey
+    # container from upstream's example compose is not
+    # needed and this stays a single container with no
+    # external database.
+    # No authentication is configured: SearXNG has no
+    # account system, so anyone who can reach the port
+    # can use the search over plain HTTP — trusted LAN
+    # only, never expose it to the internet (see the
+    # .lang, disclosed in all 26 languages). Searches
+    # are sent to external search engines, so the NAS
+    # needs internet access for results.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config.
+      # The probe uses the image's own Python (the
+      # SearXNG venv) against the documented /healthz
+      # endpoint, bypassing any proxy environment so
+      # the localhost probe is direct.
+      test: ["CMD", "/usr/local/searxng/.venv/bin/python", "-c", "import urllib.request,sys; o=urllib.request.build_opener(urllib.request.ProxyHandler({})); sys.exit(0 if o.open('http://127.0.0.1:8080/healthz', timeout=5).status==200 else 1)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18151
+    protocol: http
