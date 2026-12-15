@@ -8,21 +8,27 @@ services:
     image: searxng/searxng:2026.12.6-410179429
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image files are owned by
+    # the searxng user (uid 977); the entrypoint only
+    # warns on ownership mismatch and execs the server
+    # as the current user. The TOS installer chowns
+    # the data folders to this user.
+    user: "searxng"
+    # The image's two declared volumes, as separate
+    # subfolders of the one TOS data folder:
+    # config/ -> /etc/searxng holds settings.yml.
+    # On first start with an empty folder the image
+    # entrypoint creates settings.yml from its
+    # template and replaces the template secret_key
+    # with a random value generated from
+    # /dev/urandom, so no secret is packaged and no
+    # manual pre-configuration is needed. Keep this
+    # folder private and back it up with the rest of
+    # the NAS data; editing settings.yml there is how
+    # the instance is customized.
+    # cache/ -> /var/cache/searxng holds the runtime
+    # cache (favicon cache etc.).
     volumes:
-      # The image's two declared volumes, as separate
-      # subfolders of the one TOS data folder:
-      # config/ -> /etc/searxng holds settings.yml.
-      # On first start with an empty folder the image
-      # entrypoint creates settings.yml from its
-      # template and replaces the template secret_key
-      # with a random value generated from
-      # /dev/urandom, so no secret is packaged and no
-      # manual pre-configuration is needed. Keep this
-      # folder private and back it up with the rest of
-      # the NAS data; editing settings.yml there is how
-      # the instance is customized.
-      # cache/ -> /var/cache/searxng holds the runtime
-      # cache (favicon cache etc.).
       - /Volume1/DockerAppData/__APP_ID__/data/config:/etc/searxng
       - /Volume1/DockerAppData/__APP_ID__/data/cache:/var/cache/searxng
     # Web interface only (8080 inside the container).
@@ -30,9 +36,9 @@ services:
       - "18151:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: override and no command: override — the
-    # image declares no User, its entrypoint sets up
-    # ownership of the two volumes, generates
+    # No command: override — the entrypoint sets up
+    # ownership of the two volumes (warning only when
+    # not owned by searxng), generates
     # settings.yml with a random secret_key on first
     # start, and execs the server. The rate limiter is
     # off in the upstream default settings
